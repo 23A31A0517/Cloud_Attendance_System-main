@@ -740,7 +740,7 @@ Expected: `Connected to: 8.0.mysql_aurora.3.07.x` (or similar Aurora version).
 
 ## Developer
 
-**P.Devashish**
+**M.Raheema Begumw**
 
 
 ---
